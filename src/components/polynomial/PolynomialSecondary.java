@@ -3,13 +3,11 @@ package components.polynomial;
 /**
  * Layered implementations of secondary methods for {@code Polynomial}.
  *
- * <p>
  * Every method in this class is written using only the kernel methods
  * ({@code setCoefficient}, {@code coefficient}, {@code degree}) and the
  * {@code Standard} methods ({@code clear}, {@code newInstance},
  * {@code transferFrom}), so it works unchanged on top of any kernel
  * implementation.
- * </p>
  */
 public abstract class PolynomialSecondary implements Polynomial {
 

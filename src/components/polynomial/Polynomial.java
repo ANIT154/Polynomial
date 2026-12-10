@@ -23,17 +23,6 @@ public interface Polynomial extends PolynomialKernel {
     boolean isZero();
 
     /**
-     * Reports the coefficient of the highest-degree term of {@code this}.
-     *
-     * @return the leading coefficient of {@code this}, or 0 if {@code this}
-     *         is the zero polynomial
-     * @ensures If this is empty, leadingCoefficient is 0. Otherwise,
-     *          leadingCoefficient is the second entry of the pair in this
-     *          with the largest exponent.
-     */
-    int leadingCoefficient();
-
-    /**
      * Adds {@code p} to {@code this}.
      *
      * @param p
@@ -52,16 +41,6 @@ public interface Polynomial extends PolynomialKernel {
      * @ensures this = #this - p
      */
     void subtract(Polynomial p);
-
-    /**
-     * Multiplies every coefficient of {@code this} by {@code factor}.
-     *
-     * @param factor
-     *            the constant to multiply by
-     * @updates this
-     * @ensures this = factor * #this
-     */
-    void scale(int factor);
 
     /**
      * Multiplies {@code this} by {@code p}.

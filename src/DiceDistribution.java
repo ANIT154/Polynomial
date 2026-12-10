@@ -7,20 +7,16 @@ import components.simplewriter.SimpleWriter1L;
  * Models the distribution of totals when rolling a collection of dice, using
  * a {@code Polynomial} as its representation.
  *
- * <p>
  * The trick is a <em>generating function</em>: a die with faces 1 through 6
  * is the polynomial {@code x + x^2 + x^3 + x^4 + x^5 + x^6}, where the
  * coefficient of {@code x^t} is the number of faces showing {@code t}.
  * Multiplying the polynomials of several dice gives a polynomial whose
  * coefficient of {@code x^t} is the number of ways the dice can add up to
  * {@code t}. Counting outcomes becomes polynomial multiplication.
- * </p>
  *
- * <p>
  * Use case: the {@code Polynomial} component as the hidden representation of
  * another class (contrast with {@code RootFinder}, which uses it directly as
  * a mathematical function).
- * </p>
  *
  * @convention <pre>
  * [this.ways has only non-negative coefficients] and

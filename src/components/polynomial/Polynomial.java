@@ -3,9 +3,14 @@ package components.polynomial;
 /**
  * {@code PolynomialKernel} enhanced with secondary methods.
  *
- * In the contracts below, {@code p(x)} denotes the value of polynomial
- * {@code p} at {@code x}, and {@code +}, {@code -}, and {@code *} on
- * polynomials denote the usual polynomial arithmetic.
+ * In the contracts below, each set of pairs is interpreted as the
+ * polynomial it represents. The notation {@code p(x)} means the value
+ * of polynomial {@code p} at {@code x}. The symbols {@code +}, {@code -},
+ * and {@code *} denote ordinary polynomial arithmetic, and
+ * {@code d/dx} denotes differentiation with respect to {@code x}.
+ *
+ * Clients are responsible for keeping coefficient arithmetic within the
+ * range of {@code int}. Behavior on coefficient overflow is unspecified.
  */
 public interface Polynomial extends PolynomialKernel {
 
@@ -22,12 +27,9 @@ public interface Polynomial extends PolynomialKernel {
      *
      * @return the leading coefficient of {@code this}, or 0 if {@code this}
      *         is the zero polynomial
-     * @ensures <pre>
-     * if this = {}
-     *  then leadingCoefficient = 0
-     *  else [leadingCoefficient is the coefficient of the term of this with
-     *        the largest exponent]
-     * </pre>
+     * @ensures If this is empty, leadingCoefficient is 0. Otherwise,
+     *          leadingCoefficient is the second entry of the pair in this
+     *          with the largest exponent.
      */
     int leadingCoefficient();
 

@@ -18,15 +18,6 @@ import components.simplewriter.SimpleWriter1L;
  * another class (contrast with {@code RootFinder}, which uses it directly as
  * a mathematical function).
  *
- * @convention <pre>
- * [this.ways has only non-negative coefficients] and
- * [the sum of the coefficients of this.ways = this.outcomes] and
- * this.diceCount >= 0
- * </pre>
- * @correspondence <pre>
- * [for each total t, the number of ways to roll t with the dice added so
- *  far = this.ways.coefficient(t)]
- * </pre>
  */
 public final class DiceDistribution {
 

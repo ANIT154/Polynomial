@@ -28,8 +28,6 @@ the following form: YYYY.0M.0D.
 - Designed two different use cases for the `Polynomial` component:
   `DiceDistribution` (polynomial as a representation) and `RootFinder`
   (polynomial as a function)
-- Added a GitHub Actions workflow that compiles the project and runs the tests
-  on every push and pull request
 
 ### Updated
 

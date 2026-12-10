@@ -12,13 +12,11 @@ import org.junit.Test;
  * common methods ({@code equals}, {@code hashCode}, {@code toString})
  * implemented in {@code PolynomialSecondary}.
  *
- * <p>
  * Each test builds its expected values as separate objects and compares the
  * whole polynomial with {@code assertEquals}, so a test fails if a method
  * produces the wrong result <em>or</em> disturbs an object it should have
  * restored. The {@code equals} method these comparisons depend on is itself
  * tested at the bottom of this file.
- * </p>
  */
 public final class PolynomialTest {
 

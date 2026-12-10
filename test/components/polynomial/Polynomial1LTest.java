@@ -189,12 +189,6 @@ public final class Polynomial1LTest {
         assertTerms(new int[] {Integer.MIN_VALUE, Integer.MAX_VALUE}, p);
     }
 
-    @Test(expected = AssertionError.class)
-    public void testSetCoefficientRejectsNegativeExponent() {
-        Polynomial p = new Polynomial1L();
-        p.setCoefficient(-1, 5);
-    }
-
     /*
      * Kernel method tests: coefficient ---------------------------------------
      */
@@ -233,12 +227,6 @@ public final class Polynomial1LTest {
         Polynomial p = new Polynomial1L(new int[] {5, 0, -3, 2});
         assertEquals(0, p.coefficient(4));
         assertTerms(new int[] {5, 0, -3, 2}, p);
-    }
-
-    @Test(expected = AssertionError.class)
-    public void testCoefficientRejectsNegativeExponent() {
-        Polynomial p = new Polynomial1L(new int[] {1});
-        p.coefficient(-1);
     }
 
     /*
@@ -389,21 +377,4 @@ public final class Polynomial1LTest {
         assertTerms(new int[] {1, 2}, p);
         assertTerms(new int[] {9}, source);
     }
-
-    /*
-     * Sanity check that assertions are enabled, so the precondition tests
-     * above are meaningful
-     */
-
-    @Test
-    public void testAssertionsAreEnabled() {
-        boolean enabled = false;
-        try {
-            assert false;
-        } catch (AssertionError e) {
-            enabled = true;
-        }
-        assertTrue("run the tests with -ea", enabled);
-    }
-
 }

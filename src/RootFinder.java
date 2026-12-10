@@ -9,20 +9,16 @@ import components.simplewriter.SimpleWriter1L;
  * Finds the real roots and turning points of polynomials numerically, using
  * Newton's method.
  *
- * <p>
  * Newton's method improves a guess {@code x} for a root of {@code f} by
  * repeatedly replacing it with {@code x - f(x) / f'(x)}. The
  * {@code Polynomial} component supplies everything this needs:
  * {@code evaluate} for {@code f(x)} and {@code differentiate} for
  * {@code f'}. Applying the same method to {@code f'} finds the turning points
  * of {@code f}, and the sign of {@code f''} classifies them.
- * </p>
  *
- * <p>
  * Use case: the {@code Polynomial} component used directly by a client
  * program as a mathematical function (contrast with
  * {@code DiceDistribution}, which hides a polynomial inside another class).
- * </p>
  */
 public final class RootFinder {
 

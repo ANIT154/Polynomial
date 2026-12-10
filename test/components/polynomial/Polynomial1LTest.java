@@ -10,18 +10,14 @@ import org.junit.Test;
  * JUnit test fixture for the constructors, kernel methods, and
  * {@code Standard} methods of {@code Polynomial1L}.
  *
- * <p>
  * There is no reference implementation to compare against, so every test
  * checks the full abstract state of each object it touches with
  * {@link #assertTerms}, which inspects the polynomial through the kernel
  * methods only. This verifies both the reported results and that any
  * parameter or receiver that should be restored really is unchanged.
- * </p>
  *
- * <p>
  * Precondition tests rely on assertions being enabled ({@code -ea}), which
  * VSCode's Java test runner does by default.
- * </p>
  */
 public final class Polynomial1LTest {
 

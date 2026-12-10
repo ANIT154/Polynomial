@@ -2,7 +2,6 @@ package components.polynomial;
 
 import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotSame;
-import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
 
@@ -16,8 +15,6 @@ import org.junit.Test;
  * methods only. This verifies both the reported results and that any
  * parameter or receiver that should be restored really is unchanged.
  *
- * Precondition tests rely on assertions being enabled ({@code -ea}), which
- * VSCode's Java test runner does by default.
  */
 public final class Polynomial1LTest {
 

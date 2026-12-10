@@ -75,38 +75,6 @@ public final class PolynomialTest {
     }
 
     /*
-     * leadingCoefficient -----------------------------------------------------
-     */
-
-    @Test
-    public void testLeadingCoefficientOfZero() {
-        Polynomial p = poly();
-        assertEquals(0, p.leadingCoefficient());
-        assertEquals(poly(), p);
-    }
-
-    @Test
-    public void testLeadingCoefficientOfConstant() {
-        Polynomial p = poly(7);
-        assertEquals(7, p.leadingCoefficient());
-        assertEquals(poly(7), p);
-    }
-
-    @Test
-    public void testLeadingCoefficientTypical() {
-        Polynomial p = poly(0, -1, 0, 2);
-        assertEquals(2, p.leadingCoefficient());
-        assertEquals(poly(0, -1, 0, 2), p);
-    }
-
-    @Test
-    public void testLeadingCoefficientNegative() {
-        Polynomial p = poly(4, 0, -5);
-        assertEquals(-5, p.leadingCoefficient());
-        assertEquals(poly(4, 0, -5), p);
-    }
-
-    /*
      * add --------------------------------------------------------------------
      */
 

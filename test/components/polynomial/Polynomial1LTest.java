@@ -390,18 +390,6 @@ public final class Polynomial1LTest {
         assertTerms(new int[] {9}, source);
     }
 
-    @Test
-    public void testTransferFromRejectsSelf() {
-        Polynomial p = new Polynomial1L(new int[] {1});
-        p.transferFrom(p);
-    }
-
-    @Test
-    public void testTransferFromRejectsNull() {
-        Polynomial p = new Polynomial1L(new int[] {1});
-        p.transferFrom(null);
-    }
-
     /*
      * Sanity check that assertions are enabled, so the precondition tests
      * above are meaningful

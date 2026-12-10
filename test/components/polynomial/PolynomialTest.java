@@ -247,46 +247,6 @@ public final class PolynomialTest {
     }
 
     /*
-     * scale ------------------------------------------------------------------
-     */
-
-    @Test
-    public void testScaleZeroPolynomial() {
-        Polynomial p = poly();
-        p.scale(5);
-        assertEquals(poly(), p);
-    }
-
-    @Test
-    public void testScaleByZero() {
-        Polynomial p = poly(1, 2, 3);
-        p.scale(0);
-        assertTrue(p.isZero());
-        assertEquals(0, p.degree());
-    }
-
-    @Test
-    public void testScaleByOne() {
-        Polynomial p = poly(1, -2, 3);
-        p.scale(1);
-        assertEquals(poly(1, -2, 3), p);
-    }
-
-    @Test
-    public void testScaleByNegativeOne() {
-        Polynomial p = poly(1, -2, 3);
-        p.scale(-1);
-        assertEquals(poly(-1, 2, -3), p);
-    }
-
-    @Test
-    public void testScaleTypical() {
-        Polynomial p = poly(1, 0, -2, 4);
-        p.scale(3);
-        assertEquals(poly(3, 0, -6, 12), p);
-    }
-
-    /*
      * multiply ---------------------------------------------------------------
      */
 

@@ -16,11 +16,9 @@ import java.util.TreeMap;
  * [every key in $this.terms is >= 0] and
  * [every value in $this.terms is /= 0]
  * </pre>
- * @correspondence <pre>
- * this = {(e, c) : $this.terms maps e to c}
- * (equivalently, this is the polynomial
- *  sum over all (e, c) in $this.terms of c * x^e)
- * </pre>
+ * @correspondence Each entry in $this.terms corresponds to a pair in this.
+ *                 The key is the exponent, and the value is the coefficient.
+ *                 Every pair in this comes from an entry in $this.terms.
  */
 public class Polynomial1L extends PolynomialSecondary {
 
@@ -61,8 +59,6 @@ public class Polynomial1L extends PolynomialSecondary {
      *            the coefficients, from the constant term upward
      */
     public Polynomial1L(int[] coefficients) {
-        assert coefficients != null : "Violation of: coefficients is not null";
-
         this.createNewRep();
         for (int exponent = 0; exponent < coefficients.length; exponent++) {
             if (coefficients[exponent] != 0) {

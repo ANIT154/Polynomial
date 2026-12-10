@@ -26,23 +26,23 @@ public abstract class PolynomialSecondary implements Polynomial {
 
     @Override
     public final boolean equals(Object obj) {
-        boolean result = false;
         if (obj == this) {
-            result = true;
-        } else if (obj instanceof Polynomial) {
-            Polynomial other = (Polynomial) obj;
-            int degree = this.degree();
-            if (degree == other.degree()) {
-                result = true;
-                int exponent = 0;
-                while (result && exponent <= degree) {
-                    result = this.coefficient(exponent) == other
-                            .coefficient(exponent);
-                    exponent++;
-                }
+            return true;
+        }
+        if (!(obj instanceof Polynomial)) {
+            return false;
+        }
+        Polynomial other = (Polynomial) obj;
+        int degree = this.degree();
+        if (degree != other.degree()) {
+            return false;
+        }
+        for (int exponent = degree; exponent >= 0; exponent--) {
+            if (this.coefficient(exponent) != other.coefficient(exponent)) {
+                return false;
             }
         }
-        return result;
+        return true;
     }
 
     @Override

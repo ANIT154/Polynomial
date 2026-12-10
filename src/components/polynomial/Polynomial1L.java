@@ -7,12 +7,10 @@ import java.util.TreeMap;
  * {@code Polynomial} represented as a {@link java.util.TreeMap} from exponent
  * to coefficient, with implementations of primary methods.
  *
- * <p>
  * A sorted map was chosen because it stores only the non-zero terms (so a
  * sparse polynomial like {@code x^1000 + 1} costs two entries, not 1001), it
  * gives O(log n) lookup and update of a single term, and its largest key is
  * exactly the degree, which {@code lastKey()} reports in O(log n).
- * </p>
  *
  * @convention <pre>
  * [every key in $this.terms is >= 0] and

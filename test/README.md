@@ -27,5 +27,4 @@ the abstract state of each polynomial directly:
 Each method is tested on the zero polynomial, constants, typical cases, and
 edge cases such as cancelling the leading term, sparse polynomials with large
 exponents, extreme `int` values, and calls where an argument is the receiver
-itself (`p.add(p)`). Precondition checks are tested too, which requires
-running with assertions enabled (`-ea`, which is VSCode's default).
+itself (`p.add(p)`).

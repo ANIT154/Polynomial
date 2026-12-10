@@ -59,11 +59,6 @@ public class Polynomial1L extends PolynomialSecondary {
      *
      * @param coefficients
      *            the coefficients, from the constant term upward
-     * @requires coefficients is not null
-     * @ensures <pre>
-     * this = {(e, coefficients[e]) :
-     *         0 <= e < |coefficients| and coefficients[e] /= 0}
-     * </pre>
      */
     public Polynomial1L(int[] coefficients) {
         assert coefficients != null : "Violation of: coefficients is not null";

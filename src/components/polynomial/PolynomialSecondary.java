@@ -16,7 +16,8 @@ public abstract class PolynomialSecondary implements Polynomial {
      */
 
     /**
-     * Multiplier used to combine coefficients in {@code hashCode} (A Java convention; `String.hashCode` also uses 31.).
+     * Multiplier used to combine coefficients in {@code hashCode},
+     * (A Java convention; {String.hashCode} also uses 31).
      */
     private static final int HASH_MULTIPLIER = 31;
 

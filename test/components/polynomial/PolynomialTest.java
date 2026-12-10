@@ -14,7 +14,7 @@ import org.junit.Test;
  *
  * Each test builds its expected values as separate objects and compares the
  * whole polynomial with {@code assertEquals}, so a test fails if a method
- * produces the wrong result <em>or</em> disturbs an object it should have
+ * produces the wrong result or disturbs an object it should have
  * restored. The {@code equals} method these comparisons depend on is itself
  * tested at the bottom of this file.
  */

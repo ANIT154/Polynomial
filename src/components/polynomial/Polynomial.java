@@ -3,11 +3,9 @@ package components.polynomial;
 /**
  * {@code PolynomialKernel} enhanced with secondary methods.
  *
- * <p>
  * In the contracts below, {@code p(x)} denotes the value of polynomial
  * {@code p} at {@code x}, and {@code +}, {@code -}, and {@code *} on
  * polynomials denote the usual polynomial arithmetic.
- * </p>
  */
 public interface Polynomial extends PolynomialKernel {
 

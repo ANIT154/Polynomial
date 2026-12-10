@@ -109,11 +109,6 @@ public abstract class PolynomialSecondary implements Polynomial {
     }
 
     @Override
-    public int leadingCoefficient() {
-        return this.coefficient(this.degree());
-    }
-
-    @Override
     public void add(Polynomial p) {
         assert p != null : "Violation of: p is not null";
 
@@ -145,22 +140,7 @@ public abstract class PolynomialSecondary implements Polynomial {
             }
         }
     }
-
-    @Override
-    public void scale(int factor) {
-        /*
-         * When factor is 0, every term is set to 0 and therefore removed, so
-         * no special case is needed
-         */
-        int degree = this.degree();
-        for (int exponent = 0; exponent <= degree; exponent++) {
-            int coefficient = this.coefficient(exponent);
-            if (coefficient != 0) {
-                this.setCoefficient(exponent, coefficient * factor);
-            }
-        }
-    }
-
+    
     @Override
     public void multiply(Polynomial p) {
         assert p != null : "Violation of: p is not null";

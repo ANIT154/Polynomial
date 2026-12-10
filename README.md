@@ -1,9 +1,5 @@
 # Polynomial: An OSU Software Sequence Component
 
-<!-- Optional: add a status badge by replacing USERNAME and REPO below
-[![Tests](https://github.com/USERNAME/REPO/actions/workflows/test.yml/badge.svg)](https://github.com/USERNAME/REPO/actions/workflows/test.yml)
--->
-
 `Polynomial` is a software component for single-variable polynomials with
 integer coefficients, such as `3x^2 - x + 5`. It supports polynomial
 arithmetic, evaluation, and differentiation, and it is built in the layered
@@ -71,12 +67,6 @@ contain 121 JUnit 4 tests:
   and `toString`, including edge cases such as the zero polynomial, cancelling
   the leading term, sparse polynomials, and aliasing (`p.add(p)`,
   `p.multiply(p)`).
-
-Precondition tests need assertions to be enabled (`-ea`). The VSCode Java test
-runner enables them by default.
-
-Every push and pull request is tested automatically by
-[GitHub Actions](.github/workflows/test.yml).
 
 ## Building and Running
 

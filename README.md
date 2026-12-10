@@ -59,7 +59,7 @@ The two sample programs in [`src`](src) use the component in different ways:
 ## Testing
 
 The test suites in [`test/components/polynomial`](test/components/polynomial)
-contain 121 JUnit 4 tests:
+contain 106 JUnit 4 tests:
 
 - `Polynomial1LTest` covers the constructors, kernel methods, and `Standard`
   methods, checking the whole abstract state of every object after each call.

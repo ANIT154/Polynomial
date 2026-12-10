@@ -30,7 +30,7 @@ System.out.println(p);               // "2x"
 | --- | --- | --- |
 | Standard | `Standard<Polynomial>` (OSU) | `clear`, `newInstance`, `transferFrom` |
 | Kernel | `PolynomialKernel` | `setCoefficient`, `coefficient`, `degree` |
-| Enhanced | `Polynomial` | `isZero`, `leadingCoefficient`, `add`, `subtract`, `scale`, `multiply`, `evaluate`, `differentiate` |
+| Enhanced | `Polynomial` | `isZero`, `add`, `subtract`, `multiply`, `evaluate`, `differentiate` |
 | Secondary | `PolynomialSecondary` | all enhanced methods, plus `equals`, `hashCode`, `toString`, written using only kernel and `Standard` methods |
 | Implementation | `Polynomial1L` | kernel and `Standard` methods on a `TreeMap` from exponent to coefficient |
 

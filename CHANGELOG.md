@@ -31,8 +31,5 @@ the following form: YYYY.0M.0D.
 
 ### Updated
 
-- Changed design to make `coefficient` a kernel method rather than a
-  secondary method, so that reading a term no longer requires taking the
-  polynomial apart (Design #2) or recursion over every degree (Design #3)
 - Changed design to store only non-zero terms, so the degree is always the
   largest stored exponent and sparse polynomials stay small

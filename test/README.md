@@ -16,10 +16,9 @@ test
 There is no reference implementation to compare against, so the tests check
 the abstract state of each polynomial directly:
 
-- `Polynomial1LTest` uses a helper, `assertTerms`, that checks the degree and
-  every coefficient through the kernel methods. It is called on every object a
-  test touches, so a test fails if a method gives a wrong answer *or* changes
-  something it should have left alone.
+- `Polynomial1LTest` uses `createFromArgs` to build expected polynomials
+  and `assertEquals` to compare them with actual polynomials. Tests also
+  check return values and verify that objects stay unchanged where required.
 - `PolynomialTest` builds its expected results as separate objects and
   compares whole polynomials with `assertEquals`. The `equals` method it
   relies on is tested on its own at the end of the file.

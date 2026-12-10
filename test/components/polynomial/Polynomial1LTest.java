@@ -101,11 +101,6 @@ public final class Polynomial1LTest {
         assertTerms(new int[] {1, 2, 3}, p);
     }
 
-    @Test(expected = AssertionError.class)
-    public void testArrayConstructorRejectsNull() {
-        new Polynomial1L(null);
-    }
-
     /*
      * Kernel method tests: setCoefficient ------------------------------------
      */

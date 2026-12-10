@@ -150,10 +150,8 @@ classDiagram
     class Polynomial {
         <<interface>>
         +isZero() boolean
-        +leadingCoefficient() int
         +add(Polynomial p)
         +subtract(Polynomial p)
-        +scale(int factor)
         +multiply(Polynomial p)
         +evaluate(double x) double
         +differentiate()

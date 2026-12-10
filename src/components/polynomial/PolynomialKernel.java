@@ -5,18 +5,14 @@ import components.standard.Standard;
 /**
  * Polynomial kernel component with primary methods.
  *
- * <p>
  * A polynomial is a finite sum of terms of the form {@code c * x^e}, where the
  * exponent {@code e} is a non-negative integer and the coefficient {@code c}
  * is a non-zero integer. For example, {@code 3x^2 - x + 5} has three terms:
  * (2, 3), (1, -1), and (0, 5). The zero polynomial has no terms at all.
- * </p>
  *
- * <p>
  * Coefficients are stored as {@code int}s. Clients are responsible for
  * keeping coefficient arithmetic within the range of {@code int}; behavior on
  * overflow is not specified.
- * </p>
  *
  * @mathsubtypes <pre>
  * TERM is (exponent: integer, coefficient: integer)

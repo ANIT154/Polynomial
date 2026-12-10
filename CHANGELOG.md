@@ -23,7 +23,7 @@ the following form: YYYY.0M.0D.
   `Standard` methods
 - Designed kernel implementation `Polynomial1L` on a `TreeMap` from exponent
   to coefficient, with its convention and correspondence
-- Designed test suite for the `Polynomial` component (121 JUnit tests across
+- Designed test suite for the `Polynomial` component (106 JUnit tests across
   `Polynomial1LTest` and `PolynomialTest`)
 - Designed two different use cases for the `Polynomial` component:
   `DiceDistribution` (polynomial as a representation) and `RootFinder`
@@ -36,5 +36,3 @@ the following form: YYYY.0M.0D.
   polynomial apart (Design #2) or recursion over every degree (Design #3)
 - Changed design to store only non-zero terms, so the degree is always the
   largest stored exponent and sparse polynomials stay small
-- Changed design to add `scale` and `leadingCoefficient`, which both use
-  cases needed
